@@ -290,6 +290,22 @@ Extremely restrictive input/output token limits.
 
 
 
+### [OpenClaw AI](https://ai.trxenergy.vip)
+
+**Limits:**
+
+50,000 sats free credits per day per IP (L402), then pay-per-token over Lightning. No account, no API key, no credit card.
+
+**Base URL:** `https://ai.trxenergy.vip/v1` (OpenAI-compatible)
+
+- deepseek-r1
+- qwen3.6-27b
+- codellama-13b
+- llama3
+- llama2
+- openchat-7b
+- qwen2.5-1.5b
+
 ## Providers with trial credits
 
 ### [Fireworks](https://fireworks.ai/)
